@@ -93,6 +93,10 @@ Live tests against a real TIA Portal are in `scripts/live`. Their client (`mcp_c
 | `test_live_extras.py` | Data types, instance DBs, rename, move, copy, watch tables, libraries, technology objects, classic delete, archive |
 | `test_live_crash.py` | TIA Portal dies during a session, the running servers recover |
 
+## Feedback
+
+If the server helps you, a ⭐ at the top of the page helps other automation engineers find it. Even more useful is a short [issue](https://github.com/Herzog-GmbH/herzog-tia-mcp/issues): what you use it for and what is missing.
+
 ## License
 
 MIT, see [LICENSE](LICENSE). Further documentation is in [docs/](docs/README.md); most of it describes the shared core and the `read-write` and `full` modes.
